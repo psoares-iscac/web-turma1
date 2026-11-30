@@ -6,6 +6,6 @@
 require __DIR__ . '/sessao.php';
 
 if (empty($_SESSION['admin'])) {
-    header('Location: entrar.php');
+    header('Location: index.php');
     exit;
 }
